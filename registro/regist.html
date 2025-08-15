@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Cuenta | G.I.Q</title>
+    <link rel="stylesheet" href="/registro/regus.css">
+
+</head>
+<body>
+    <div class="register-container">
+        <button class="back-arrow" onclick="window.history.back()" title="Volver">&#8592;</button>
+        <div class="logo">
+            <img src="/LogoG.I.Q.png" alt="">
+        </div>
+        <div class="register-title">Crear Cuenta</div>
+        <div class="register-subtitle">Únete a G.I.Q</div>
+        <form class="register-form" id="registerForm" autocomplete="off">
+            <div class="input-group">
+                <span class="input-icon">👤</span>
+                <input type="text" placeholder="Nombre completo" id="nombre" required>
+            </div>
+            <div class="input-group">
+                <span class="input-icon">📧</span>
+                <input type="email" placeholder="Correo electrónico" id="correo" required>
+            </div>
+            <div class="input-group">
+                <span class="input-icon">📄</span>
+                <input type="text" placeholder="Número de documento" id="documento" required>
+            </div>
+            <div class="input-group">
+                <span class="input-icon">🔒</span>
+                <input type="password" placeholder="Crear contraseña" id="password" required>
+                <button type="button" class="toggle-password" onclick="togglePassword()">👁️</button>
+            </div>
+            <button  type="submit" class="register-btn">Crear Cuenta</button>
+        </form>
+        <div class="login-link">
+            ¿Ya tienes cuenta? <a href="#" onclick="goToLogin(event)">Inicia sesión</a>
+        </div>
+    </div>
+    <script src="/registro/re.js"></script>
+    
+</body>
+</html>
